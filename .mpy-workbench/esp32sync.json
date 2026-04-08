@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "syncId": "ce42a8c0-b485-4053-b92f-755314605748",
+  "root": "/home/smookie/src/esp32PhoneV2-mpy",
+  "generatedAt": 1775659263193,
+  "files": {
+    "boot.py": {
+      "size": 50,
+      "mtime": 1775659101044
+    },
+    "esp32phone/__init__.py": {
+      "size": 42,
+      "mtime": 1775658683757
+    },
+    "esp32phone/apps/__init__.py": {
+      "size": 42,
+      "mtime": 1775658961436
+    },
+    "esp32phone/apps/menu_app.py": {
+      "size": 2216,
+      "mtime": 1775658961436
+    },
+    "esp32phone/apps/music_app.py": {
+      "size": 971,
+      "mtime": 1775658961437
+    },
+    "esp32phone/apps/phone_app.py": {
+      "size": 2029,
+      "mtime": 1775658961437
+    },
+    "esp32phone/apps/settings_app.py": {
+      "size": 2177,
+      "mtime": 1775659217226
+    },
+    "esp32phone/apps/sms_app.py": {
+      "size": 2768,
+      "mtime": 1775659217226
+    },
+    "esp32phone/boot.py": {
+      "size": 304,
+      "mtime": 1775659003035
+    },
+    "esp32phone/config.py": {
+      "size": 1598,
+      "mtime": 1775658781854
+    },
+    "esp32phone/core/__init__.py": {
+      "size": 59,
+      "mtime": 1775658781857
+    },
+    "esp32phone/core/event_bus.py": {
+      "size": 1415,
+      "mtime": 1775658781857
+    },
+    "esp32phone/core/scheduler.py": {
+      "size": 1867,
+      "mtime": 1775658781857
+    },
+    "esp32phone/core/service_manager.py": {
+      "size": 2391,
+      "mtime": 1775658781857
+    },
+    "esp32phone/drivers/__init__.py": {
+      "size": 42,
+      "mtime": 1775658876915
+    },
+    "esp32phone/drivers/max98357a.py": {
+      "size": 947,
+      "mtime": 1775659101043
+    },
+    "esp32phone/drivers/pcm1809.py": {
+      "size": 792,
+      "mtime": 1775659101043
+    },
+    "esp32phone/drivers/sim7680.py": {
+      "size": 7306,
+      "mtime": 1775658876917
+    },
+    "esp32phone/drivers/st7567.py": {
+      "size": 4216,
+      "mtime": 1775658876917
+    },
+    "esp32phone/drivers/storage.py": {
+      "size": 1035,
+      "mtime": 1775658876918
+    },
+    "esp32phone/drivers/tca9555.py": {
+      "size": 2937,
+      "mtime": 1775658876917
+    },
+    "esp32phone/gui/__init__.py": {
+      "size": 19,
+      "mtime": 1775658961435
+    },
+    "esp32phone/gui/screens.py": {
+      "size": 283,
+      "mtime": 1775658961435
+    },
+    "esp32phone/gui/ui_core.py": {
+      "size": 521,
+      "mtime": 1775658961435
+    },
+    "esp32phone/hal/__init__.py": {
+      "size": 43,
+      "mtime": 1775658781854
+    },
+    "esp32phone/hal/gpio_hal.py": {
+      "size": 1162,
+      "mtime": 1775658781857
+    },
+    "esp32phone/hal/i2c_hal.py": {
+      "size": 1820,
+      "mtime": 1775658781856
+    },
+    "esp32phone/hal/i2s_hal.py": {
+      "size": 1573,
+      "mtime": 1775658781856
+    },
+    "esp32phone/hal/spi_hal.py": {
+      "size": 1772,
+      "mtime": 1775658781856
+    },
+    "esp32phone/hal/uart_hal.py": {
+      "size": 1899,
+      "mtime": 1775658781856
+    },
+    "esp32phone/main.py": {
+      "size": 6286,
+      "mtime": 1775659003035
+    },
+    "esp32phone/services/__init__.py": {
+      "size": 47,
+      "mtime": 1775658917757
+    },
+    "esp32phone/services/audio_service.py": {
+      "size": 1427,
+      "mtime": 1775658917758
+    },
+    "esp32phone/services/display_service.py": {
+      "size": 1844,
+      "mtime": 1775659217226
+    },
+    "esp32phone/services/gsm_service.py": {
+      "size": 4392,
+      "mtime": 1775659217226
+    },
+    "esp32phone/services/keyboard_service.py": {
+      "size": 3670,
+      "mtime": 1775658917758
+    },
+    "esp32phone/services/system_service.py": {
+      "size": 1064,
+      "mtime": 1775658917758
+    },
+    "esp32phone/services/wifi_service.py": {
+      "size": 3205,
+      "mtime": 1775658917757
+    },
+    "main.py": {
+      "size": 39,
+      "mtime": 1775659003035
+    },
+    "plan.md": {
+      "size": 10315,
+      "mtime": 1775658380496
+    }
+  }
+}

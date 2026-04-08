@@ -1,0 +1,278 @@
+[
+  {
+    "fullPath": "/boot.py",
+    "name": "boot.py",
+    "isDir": false,
+    "depth": 0
+  },
+  {
+    "fullPath": "/esp32phone",
+    "name": "esp32phone",
+    "isDir": true,
+    "depth": 0
+  },
+  {
+    "fullPath": "/esp32phone/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/apps",
+    "name": "apps",
+    "isDir": true,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/apps/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/apps/menu_app.py",
+    "name": "menu_app.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/apps/music_app.py",
+    "name": "music_app.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/apps/phone_app.py",
+    "name": "phone_app.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/apps/settings_app.py",
+    "name": "settings_app.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/apps/sms_app.py",
+    "name": "sms_app.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/boot.py",
+    "name": "boot.py",
+    "isDir": false,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/config.py",
+    "name": "config.py",
+    "isDir": false,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/core",
+    "name": "core",
+    "isDir": true,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/core/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/core/event_bus.py",
+    "name": "event_bus.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/core/scheduler.py",
+    "name": "scheduler.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/core/service_manager.py",
+    "name": "service_manager.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers",
+    "name": "drivers",
+    "isDir": true,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/drivers/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers/max98357a.py",
+    "name": "max98357a.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers/pcm1809.py",
+    "name": "pcm1809.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers/sim7680.py",
+    "name": "sim7680.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers/st7567.py",
+    "name": "st7567.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers/storage.py",
+    "name": "storage.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/drivers/tca9555.py",
+    "name": "tca9555.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/gui",
+    "name": "gui",
+    "isDir": true,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/gui/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/gui/screens.py",
+    "name": "screens.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/gui/ui_core.py",
+    "name": "ui_core.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/hal",
+    "name": "hal",
+    "isDir": true,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/hal/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/hal/gpio_hal.py",
+    "name": "gpio_hal.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/hal/i2c_hal.py",
+    "name": "i2c_hal.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/hal/i2s_hal.py",
+    "name": "i2s_hal.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/hal/spi_hal.py",
+    "name": "spi_hal.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/hal/uart_hal.py",
+    "name": "uart_hal.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/main.py",
+    "name": "main.py",
+    "isDir": false,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/services",
+    "name": "services",
+    "isDir": true,
+    "depth": 1
+  },
+  {
+    "fullPath": "/esp32phone/services/__init__.py",
+    "name": "__init__.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/services/audio_service.py",
+    "name": "audio_service.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/services/display_service.py",
+    "name": "display_service.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/services/gsm_service.py",
+    "name": "gsm_service.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/services/keyboard_service.py",
+    "name": "keyboard_service.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/services/system_service.py",
+    "name": "system_service.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/esp32phone/services/wifi_service.py",
+    "name": "wifi_service.py",
+    "isDir": false,
+    "depth": 2
+  },
+  {
+    "fullPath": "/main.py",
+    "name": "main.py",
+    "isDir": false,
+    "depth": 0
+  }
+]
